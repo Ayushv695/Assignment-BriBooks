@@ -1,0 +1,478 @@
+{
+  "info": {
+    "_postman_id": "2861de29-fc6c-4500-adc7-b11ddf7dc801",
+    "name": "ayush verma assignment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "30230012",
+    "_collection_link": "https://go.postman.co/collection/30230012-2861de29-fc6c-4500-adc7-b11ddf7dc801?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"John Doe\",\r\n    \"email\":\"john+2@example.com\",\r\n    \"password\":\"password\",\r\n    \"password_confirmation\":\"password\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost/ayush_verma_assignment/api/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "ayush_verma_assignment",
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\":\"John Doe\",\r\n    \"email\":\"john+2@example.com\",\r\n    \"password\":\"password\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost/ayush_verma_assignment/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "ayush_verma_assignment",
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Profile",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0L2F5dXNoX3Zlcm1hX2Fzc2lnbm1lbnQvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NzkzMDQwOTAsImV4cCI6MTc3OTMwNzY5MCwibmJmIjoxNzc5MzA0MDkwLCJqdGkiOiJrYmIxV1ZtM0I3OXZLS3FRIiwic3ViIjoiMSIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.4bGY-Cn2HIRLGsMRnpOlNR9YNkUmkwUErd40xyVSGO4",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost/ayush_verma_assignment/api/auth/profile",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "ayush_verma_assignment",
+                "api",
+                "auth",
+                "profile"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Logout",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0L2F5dXNoX3Zlcm1hX2Fzc2lnbm1lbnQvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NzkyOTU5ODAsImV4cCI6MTc3OTI5OTU4MCwibmJmIjoxNzc5Mjk1OTgwLCJqdGkiOiJjSVRWU0tqRzdsdkwwWHRxIiwic3ViIjoiMSIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.yCXG7HyX5hctj8VKuTtJNFHH7aoIg4xJ-GazG6p-SBY",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost/ayush_verma_assignment/api/auth/logout",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "ayush_verma_assignment",
+                "api",
+                "auth",
+                "logout"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Books Crud",
+      "item": [
+        {
+          "name": "Add Book",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0L2F5dXNoX3Zlcm1hX2Fzc2lnbm1lbnQvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NzkzMDc4NDksImV4cCI6MTc3OTMxMTQ0OSwibmJmIjoxNzc5MzA3ODQ5LCJqdGkiOiIzZ01qbVFXREh6YUdwY0hrIiwic3ViIjoiMSIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.WvdvhWHo3bPwwyPGSz42lQ_5NzPlYfilbXKmat5RhDI",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "title",
+                  "value": "Clean Code1",
+                  "type": "text",
+                  "uuid": "3fa2e657-b0de-4e95-b80c-47d67acc20d6"
+                },
+                {
+                  "key": "author",
+                  "value": "Robert C. Martin",
+                  "type": "text",
+                  "uuid": "1d4d6872-0e33-433d-9c25-1ead639c6bfc"
+                },
+                {
+                  "key": "price",
+                  "value": "29.99",
+                  "type": "text",
+                  "uuid": "e2055abe-53a2-4890-a755-c326f53b4f03"
+                },
+                {
+                  "key": "published_date",
+                  "value": "2008-08-01",
+                  "type": "text",
+                  "uuid": "3a002c07-393e-4496-89b6-b9358eede847"
+                },
+                {
+                  "key": "cover_image",
+                  "type": "file",
+                  "uuid": "78833cc3-1778-4524-8f66-4e1cdf5ad7a0",
+                  "src": "/C:/Users/verma/Pictures/Screenshots/Screenshot (65).png"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost/ayush_verma_assignment/api/books",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "ayush_verma_assignment",
+                "api",
+                "books"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update Book",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0L2F5dXNoX3Zlcm1hX2Fzc2lnbm1lbnQvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NzkzMDc4NDksImV4cCI6MTc3OTMxMTQ0OSwibmJmIjoxNzc5MzA3ODQ5LCJqdGkiOiIzZ01qbVFXREh6YUdwY0hrIiwic3ViIjoiMSIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.WvdvhWHo3bPwwyPGSz42lQ_5NzPlYfilbXKmat5RhDI",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "_method",
+                  "value": "PUT",
+                  "type": "text",
+                  "uuid": "46bfa8bf-360b-449d-9c90-c7d2d58f04be"
+                },
+                {
+                  "key": "title",
+                  "value": "Laravel Book",
+                  "type": "text",
+                  "uuid": "83c1b2bf-b700-4111-93a9-6a7767b6eaa5"
+                },
+                {
+                  "key": "author",
+                  "value": "Robert C. Martin",
+                  "type": "text",
+                  "uuid": "1d4d6872-0e33-433d-9c25-1ead639c6bfc"
+                },
+                {
+                  "key": "price",
+                  "value": "398",
+                  "type": "text",
+                  "uuid": "e2055abe-53a2-4890-a755-c326f53b4f03"
+                },
+                {
+                  "key": "published_date",
+                  "value": "2008-08-04",
+                  "type": "text",
+                  "uuid": "3a002c07-393e-4496-89b6-b9358eede847"
+                },
+                {
+                  "key": "cover_image",
+                  "type": "file",
+                  "uuid": "78833cc3-1778-4524-8f66-4e1cdf5ad7a0",
+                  "src": "/C:/Users/verma/Pictures/Screenshots/Screenshot 2026-03-30 105413.png"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost/ayush_verma_assignment/api/books/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "ayush_verma_assignment",
+                "api",
+                "books",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Fetch One",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0L2F5dXNoX3Zlcm1hX2Fzc2lnbm1lbnQvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NzkzMDc4NDksImV4cCI6MTc3OTMxMTQ0OSwibmJmIjoxNzc5MzA3ODQ5LCJqdGkiOiIzZ01qbVFXREh6YUdwY0hrIiwic3ViIjoiMSIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.WvdvhWHo3bPwwyPGSz42lQ_5NzPlYfilbXKmat5RhDI",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "http://localhost/ayush_verma_assignment/api/books/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "ayush_verma_assignment",
+                "api",
+                "books",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Books List",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0L2F5dXNoX3Zlcm1hX2Fzc2lnbm1lbnQvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NzkzMDc4NDksImV4cCI6MTc3OTMxMTQ0OSwibmJmIjoxNzc5MzA3ODQ5LCJqdGkiOiIzZ01qbVFXREh6YUdwY0hrIiwic3ViIjoiMSIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.WvdvhWHo3bPwwyPGSz42lQ_5NzPlYfilbXKmat5RhDI",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "http://localhost/ayush_verma_assignment/api/books?per_page=1&search=clean&page=2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "ayush_verma_assignment",
+                "api",
+                "books"
+              ],
+              "query": [
+                {
+                  "key": "per_page",
+                  "value": "1"
+                },
+                {
+                  "key": "search",
+                  "value": "clean"
+                },
+                {
+                  "key": "page",
+                  "value": "2"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Book",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0L2F5dXNoX3Zlcm1hX2Fzc2lnbm1lbnQvYXBpL2F1dGgvbG9naW4iLCJpYXQiOjE3NzkzMDQwOTAsImV4cCI6MTc3OTMwNzY5MCwibmJmIjoxNzc5MzA0MDkwLCJqdGkiOiJrYmIxV1ZtM0I3OXZLS3FRIiwic3ViIjoiMSIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.4bGY-Cn2HIRLGsMRnpOlNR9YNkUmkwUErd40xyVSGO4",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Accept",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "http://localhost/ayush_verma_assignment/api/books/3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "ayush_verma_assignment",
+                "api",
+                "books",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
